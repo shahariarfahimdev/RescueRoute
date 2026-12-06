@@ -31,3 +31,9 @@ Java, Swing, AWT, HTML, CSS, JavaScript, graph algorithms and priority queues (J
 One sample city map. Educational simulation only; not a real emergency dispatch system.
 
 Developed by Shahariar Fahim with AI-assisted development.
+
+## Portfolio navigation
+
+**Featured project · Project 1 of 27.** Weighted-graph routing and emergency-response simulation.
+
+[Browse projects in recommended order](https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio#project-index--recommended-viewing-order).
